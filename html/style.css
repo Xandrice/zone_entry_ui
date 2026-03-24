@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: transparent;
+}
+
+.zone-popup {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -56%);
+    max-width: 85vw;
+    color: #ffffff;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    text-align: center;
+    background: transparent;
+    border: none;
+    text-shadow:
+        -2px -2px 0 rgba(0, 0, 0, 0.9),
+        2px -2px 0 rgba(0, 0, 0, 0.9),
+        -2px 2px 0 rgba(0, 0, 0, 0.9),
+        2px 2px 0 rgba(0, 0, 0, 0.9),
+        0 6px 12px rgba(0, 0, 0, 0.85);
+    opacity: 0;
+    transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.zone-popup.visible {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.zone-popup.hidden {
+    opacity: 0;
+    transform: translate(-50%, -56%);
+}
+
+.label {
+    display: block;
+    font-size: 1.2rem;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.15rem;
+    color: rgba(255, 255, 255, 0.95);
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+}
+
+.zone-name {
+    display: block;
+    font-size: 2.4rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Arial Black", Impact, "Trebuchet MS", sans-serif;
+}
